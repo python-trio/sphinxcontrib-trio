@@ -44,7 +44,7 @@ pygments==2.19.2
     # via
     #   pytest
     #   sphinx
-pytest==9.0.2
+pytest==9.0.3
     # via
     #   -r test-requirements.in
     #   pytest-cov
